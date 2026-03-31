@@ -7,5 +7,5 @@ print(g.say_goodbye())
 
 print(sqrt(16))
 
-test_result = add(30, 20)
+test_result = add(40, 40)
 print(test_result)
